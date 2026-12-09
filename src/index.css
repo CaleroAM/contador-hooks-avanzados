@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #fdf6e3; color: #2d3436; }
+main { max-width: 440px; margin: 0 auto; padding: 40px 16px; text-align: center; }
+h1 { margin-bottom: 0; }
+.sub { color: #888; margin-top: 4px; }
+.contador { background: #fff; padding: 24px; border-radius: 16px; box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+h2 { font-size: 64px; margin: 0 0 10px; color: #00b894; }
+h2.negativo { color: #d63031; }
+.cantidad { display: flex; justify-content: center; align-items: center; gap: 8px; color: #636e72; }
+.cantidad input { width: 70px; padding: 6px; border-radius: 6px; border: 1px solid #ccc; text-align: center; }
+.botones { display: flex; justify-content: center; gap: 10px; margin-top: 12px; }
+button { padding: 10px 20px; font-size: 18px; border: none; border-radius: 10px; background: #0984e3; color: #fff; cursor: pointer; }
+button:focus-visible { outline: 3px solid #fdcb6e; }
+button.secundario { background: #b2bec3; font-size: 15px; color: #2d3436; }
+button:disabled { opacity: .4; cursor: not-allowed; }
+ol { text-align: left; max-height: 200px; overflow: auto; }
+.vacio { color: #b2bec3; }
+.renders { color: #b2bec3; }
